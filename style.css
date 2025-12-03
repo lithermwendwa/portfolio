@@ -1,0 +1,37 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background:white;
+    color: #333;
+}
+header{
+    padding:1rem ;
+    background:#480038;
+    color:white ;
+    text-align:none ;
+}
+nav bar{
+    display: none;
+
+}
+section{
+    padding:2 rem ;
+}
+.project{
+    background:white ;
+    padding:1rem ;
+    margin:1 rem 0 ;
+    box-shadow:0 0 5px rgba(0, 0, 0, 0.1) ;
+}
+footer{
+    text-align:center ;
+    padding:1rem ;
+    background:#FFD9EC ;
+
+}
+a:hover{
+    color:#AD1E72 ;
+    text-decoration: underline;
+    
+}
